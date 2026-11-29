@@ -1,0 +1,18 @@
+﻿FestGrowth AI - RISA Labs Growth APM Assignment
+
+Candidate: Yadav Vijay Kapil
+Institute: IIT (BHU) Varanasi
+Challenge: Attendee Growth
+Selected City: Bengaluru
+
+LIVE APPLICATION:
+https://festgrowth-ai.onrender.com
+
+GITHUB REPOSITORY:
+https://github.com/vijayyadav-x/FestGrowthAI_Submission
+
+Note: The application is hosted on Render's free tier.
+Initial loading may take 50 seconds or more after inactivity.
+
+Detailed documentation and setup instructions are available
+in FestGrowthAI/README.md.
