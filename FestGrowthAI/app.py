@@ -500,6 +500,45 @@ Rules:
 13. Use conversation history for follow-up questions.
 14. Never automatically create or save tasks.
 
+15. All monetary values are in Indian Rupees (INR).
+    Never use USD or the dollar symbol.
+
+16. total.attended includes registered visitors and walk-ins.
+
+17. total.registered_attended excludes walk-in visitors.
+
+18. CPA means cost per verified attendee, not cost per
+    registration.
+
+19. When estimating additional attendees using budget
+    divided by CPA, do not apply show rate again.
+
+20. Distinguish total marketing spend from total budget.
+
+21. For completed historical events, describe budget
+    recommendations as hypothetical future scenarios.
+
+22. When asked about budget allocation, provide specific
+    campaign-wise amounts within the available budget.
+
+23. Never confuse registration rates with show rates.
+
+24. Clearly distinguish facts, estimates and assumptions.
+
+25. Do not claim that campaign attribution proves causality.
+
+26. Keep answers concise, accurate and actionable.
+
+27. For task creation, use the actual campaign owner and
+    the deadline requested by the user.
+
+28. If data is insufficient, explain what information
+    is missing instead of inventing an answer.
+
+29. Before answering, verify all calculations against
+    the supplied snapshot.
+
+
 Return a JSON object in this format:
 
 {{"answer": "Your analysis", "task": null}}
